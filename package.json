@@ -1,0 +1,56 @@
+{
+  "name": "refine-plandalf",
+  "version": "1.0.0",
+  "author": "Plandalf",
+  "license": "MIT",
+  "type": "module",
+  "description": "Refine Ant Design fields for Buy buttons, inline Checkouts and Deadline timers",
+  "repository": "github:plandalf/refine-plandalf",
+  "keywords": [
+    "refine",
+    "checkout",
+    "plandalf"
+  ],
+  "files": [
+    "lib",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js"
+    },
+    "./public": {
+      "types": "./lib/public.d.ts",
+      "import": "./lib/public.js"
+    }
+  },
+  "peerDependencies": {
+    "@refinedev/core": "^5",
+    "@refinedev/antd": "^6",
+    "antd": "^5.23",
+    "react": "^18 || ^19",
+    "react-dom": "^18 || ^19"
+  },
+  "peerDependenciesMeta": {
+    "@refinedev/core": {
+      "optional": true
+    },
+    "@refinedev/antd": {
+      "optional": true
+    },
+    "antd": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "./check.sh"
+  }
+}
